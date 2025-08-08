@@ -1,7 +1,7 @@
 
 package com.tnsif.ioc;
 
-public class Samsung implements Phone{
+public class Samsung  implements Phone{
 	public void calling()
 	{
 		System.out.println("Calling from samsung..");
